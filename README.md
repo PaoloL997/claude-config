@@ -1,4 +1,4 @@
-# dotfiles-claude
+# claude-config
 
 Portable user-level config for Claude Code, shared between machines through
 this private repo. On Linux and macOS, `install.sh` symlinks each item into
@@ -35,11 +35,11 @@ keeps them in its own `~/.claude/settings.json`.
 
    ```bash
    # HTTPS (after gh auth login)
-   git clone https://github.com/PaoloL997/claude-config.git ~/dotfiles-claude
+   git clone https://github.com/PaoloL997/claude-config.git ~/claude-config
    # or SSH
-   git clone git@github.com:PaoloL997/claude-config.git ~/dotfiles-claude
+   git clone git@github.com:PaoloL997/claude-config.git ~/claude-config
 
-   cd ~/dotfiles-claude
+   cd ~/claude-config
    ```
 
 3. Install the plugins with the shell commands in [plugins.md](plugins.md).
@@ -52,7 +52,7 @@ keeps them in its own `~/.claude/settings.json`.
    ```
 
    Anything already in `~/.claude` at a target path is moved to
-   `~/.claude/backups-dotfiles/<timestamp>/` first. Running it again is safe:
+   `~/.claude/backups-claude-config/<timestamp>/` first. Running it again is safe:
    items already linked are left alone.
 5. Recreate the MCP servers, if `mcp.sh` lists any (export the env vars it
    asks for first):
@@ -65,10 +65,10 @@ keeps them in its own `~/.claude/settings.json`.
 
 ## Day-to-day
 
-- **Update a machine:** `cd ~/dotfiles-claude && git pull`. Symlinked items
+- **Update a machine:** `cd ~/claude-config && git pull`. Symlinked items
   change at once. Run `./install.sh` again only when a new skill folder was
   added.
-- **Change the config:** edit the files in `~/dotfiles-claude`, then commit
+- **Change the config:** edit the files in `~/claude-config`, then commit
   and push. Claude's own Edit and Write tools refuse to write through a
   symlink, so when you ask Claude to change `CLAUDE.md` or a skill, point it
   at the file in this repo.

@@ -39,7 +39,7 @@ logs/
 
 # Backups (Claude Code's own and install.sh's)
 backups/
-backups-dotfiles/
+backups-claude-config/
 
 # Local-only settings and other machine-managed folders
 settings.local.json

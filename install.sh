@@ -5,14 +5,14 @@
 # Usage: ./install.sh [--dry-run]
 #
 # Idempotent: items already linked to this repo are left alone. Anything else
-# found at a target path is moved to ~/.claude/backups-dotfiles/<timestamp>/
+# found at a target path is moved to ~/.claude/backups-claude-config/<timestamp>/
 # before the symlink is created. Linux and macOS only.
 
 set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CLAUDE_DIR="$HOME/.claude"
-BACKUP_DIR="$CLAUDE_DIR/backups-dotfiles/$(date +%Y%m%d-%H%M%S)"
+BACKUP_DIR="$CLAUDE_DIR/backups-claude-config/$(date +%Y%m%d-%H%M%S)"
 DRY_RUN=0
 
 # Items linked as a whole, relative to the repo root and to ~/.claude.
