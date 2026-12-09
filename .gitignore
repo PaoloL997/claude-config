@@ -1,0 +1,51 @@
+# Safety net: none of these belong in this repo. They are machine-specific
+# runtime state, caches or secrets that Claude Code keeps in ~/ and ~/.claude/.
+
+# Account, credentials and secrets
+.claude.json
+.claude.json.*
+.credentials.json
+credentials*
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Sessions and history
+history.jsonl
+sessions/
+session-env/
+shell-snapshots/
+file-history/
+paste-cache/
+projects/
+todos/
+plans/
+jobs/
+daemon/
+state/
+
+# Caches, telemetry and logs
+statsig/
+cache/
+caches/
+telemetry/
+plugins/
+mcp-needs-auth-cache.json
+.last-*
+*.log
+logs/
+
+# Backups (Claude Code's own and install.sh's)
+backups/
+backups-dotfiles/
+
+# Local-only settings and other machine-managed folders
+settings.local.json
+*.local.json
+skills/synced/
+ide/
+chrome/
+downloads/
+feedback/

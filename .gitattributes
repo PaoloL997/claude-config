@@ -1,0 +1,7 @@
+# Always store and check out text files with LF line endings, so the shell
+# scripts run on Linux/macOS even when the repo is edited on Windows.
+* text=auto eol=lf
+
+# Windows batch files need CRLF to run reliably in cmd.exe.
+*.cmd text eol=crlf
+*.bat text eol=crlf
