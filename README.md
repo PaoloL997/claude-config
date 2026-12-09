@@ -29,10 +29,16 @@ keeps them in its own `~/.claude/settings.json`.
 ## Set up a new machine (Linux or macOS)
 
 1. Install Claude Code and log in once (`claude`, then quit).
-2. Clone the repo:
+2. Clone the repo. It is private, so the machine needs access to GitHub
+   first: either run `gh auth login` and use the HTTPS address, or use the SSH
+   address if the machine has an SSH key added to GitHub.
 
    ```bash
-   git clone <your-private-repo-url> ~/dotfiles-claude
+   # HTTPS (after gh auth login)
+   git clone https://github.com/PaoloL997/claude-config.git ~/dotfiles-claude
+   # or SSH
+   git clone git@github.com:PaoloL997/claude-config.git ~/dotfiles-claude
+
    cd ~/dotfiles-claude
    ```
 
